@@ -1,0 +1,26 @@
+{
+  "legs": [
+    {
+      "bearing": 42,
+      "distanceM": 380
+    },
+    {
+      "bearing": 88,
+      "distanceM": 520
+    },
+    {
+      "bearing": 15,
+      "distanceM": 300
+    },
+    {
+      "bearing": 64,
+      "distanceM": 610
+    },
+    {
+      "bearing": 120,
+      "distanceM": 280
+    }
+  ],
+  "declination": -19,
+  "paceMinKm": 11
+}
